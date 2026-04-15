@@ -1,0 +1,20 @@
+Name: Priya Verma
+
+Education:
+B.E in Information Technology
+
+Experience:
+1 year experience as a Data Analyst Intern
+
+Skills:
+Python, Data Analysis, Basic Machine Learning
+
+Tools & Technologies:
+Pandas, NumPy, Excel, Matplotlib
+
+Projects:
+- Performed data analysis on sales dataset
+- Built a basic linear regression model
+
+Certifications:
+- Python for Data Science

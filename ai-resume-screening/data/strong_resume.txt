@@ -1,0 +1,20 @@
+Name: Rahul Sharma
+
+Education:
+B.Tech in Computer Science
+
+Experience:
+3.5 years of experience as a Data Scientist at XYZ Analytics.
+
+Skills:
+Python, Machine Learning, Deep Learning, Natural Language Processing, Data Analysis
+
+Tools & Technologies:
+TensorFlow, PyTorch, Pandas, NumPy, Scikit-learn, Matplotlib, SQL
+
+Projects:
+- Built NLP-based chatbot using BERT
+- Developed predictive models for customer churn using Random Forest
+
+Certifications:
+- Data Science Specialization (Coursera)

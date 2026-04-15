@@ -1,0 +1,8 @@
+Role: Data Scientist
+
+Requirements:
+- Strong knowledge of Python
+- Experience in Machine Learning and NLP
+- Minimum 2 years of experience
+- Familiarity with TensorFlow, Pandas, Scikit-learn
+- Experience in data analysis and model building

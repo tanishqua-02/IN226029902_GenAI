@@ -1,0 +1,20 @@
+Name: Amit Patel
+
+Education:
+B.Sc in Computer Science
+
+Experience:
+Fresher
+
+Skills:
+Python, C++, HTML, CSS
+
+Tools & Technologies:
+VS Code, Git
+
+Projects:
+- Created a personal portfolio website
+- Developed a basic calculator using Python
+
+Certifications:
+- Introduction to Programming
